@@ -1,0 +1,2 @@
+compilador.processing.ErrosSintacticosImpl
+compilador.processing.ErrosSintacticos
